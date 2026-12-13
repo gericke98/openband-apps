@@ -8,7 +8,7 @@
 </head><body>
 <header><div class="wrap nav">
 <a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#6247dd"/><path d="M6 16h4l3-8 5 16 3-8h5" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>OpenBand</a>
-<div class="topLinks"><a href="#apps">App gallery</a><a href="#hardware">Hardware</a><a href="https://github.com/gericke98/openband-apps" class="repoLink">GitHub ↗</a></div>
+<div class="topLinks"><a href="#pilot">Try the pilot</a><a href="#apps">App gallery</a><a href="#hardware">Hardware</a><a href="https://github.com/gericke98/openband-apps" class="repoLink">GitHub ↗</a></div>
 </div></header>
 <main class="wrap">
 <div class="launch">
@@ -64,6 +64,26 @@
     </div>
   </div>
 </div>
+<section class="pilot" id="pilot" aria-labelledby="pilotTitle">
+  <div class="pilotPitch">
+    <div class="kicker">Developer pilot · First 20 testers</div>
+    <h2 id="pilotTitle">Can you make it buzz only on a run?</h2>
+    <p>Set a cadence threshold. The virtual band should buzz once while running and stay quiet during both walks. It waits for 30 seconds at or above your threshold.</p>
+    <details><summary>Show a hint</summary><p>The simulated walker takes 108 steps per minute and the runner takes 168. Try a number between them.</p></details>
+  </div>
+  <div class="pilotLab">
+    <label for="pilotRate">Threshold in steps per minute</label>
+    <div class="pilotControls"><input id="pilotRate" type="number" min="1" max="65535" step="1" required value="100" inputmode="numeric">
+      <button class="primary" id="pilotRun">Test my rule</button></div>
+    <div id="pilotOutcome" role="status">Test on a synthetic workout. No band or sign-in needed.</div>
+    <button id="pilotSave" hidden>Download my app</button>
+  </div>
+  <div class="pilotFeedback">
+    <div><strong>What would you build next?</strong><p>Tell us what you tried or where you got stuck. Feedback is public on GitHub. Leave out contact details and health data.</p></div>
+    <a class="wait" href="https://github.com/gericke98/openband-apps/issues/new?template=developer-pilot.yml">Give feedback ↗</a>
+  </div>
+</section>
+
 <div class="hardwareBox" id="hardware">
   <div>
     <div class="kicker">Hardware in development</div>

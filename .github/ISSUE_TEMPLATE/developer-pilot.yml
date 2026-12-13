@@ -1,0 +1,37 @@
+name: Developer pilot
+description: Tell us what you tried and what you would build with OpenBand.
+title: "[Pilot] "
+labels: ["developer-pilot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying [the run-only alert challenge](https://gericke98.github.io/openband-apps/#pilot). This report is public. Please omit contact details, health data, device IDs and private files.
+  - type: dropdown
+    id: result
+    attributes:
+      label: How far did you get?
+      options:
+        - I made the alert fire only on a run
+        - I tried the rule but could not get the expected result
+        - I could not start the simulator
+        - I explored a different app
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you build or change?
+      description: Describe one app idea, a missing sensor or a step that was confusing.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: What would you prefer to use next?
+      options:
+        - Browser simulator
+        - Codex or Claude Code
+        - A phone or wearable I already own
+        - An OpenBand developer kit
+        - None of these

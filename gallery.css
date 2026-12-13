@@ -107,3 +107,16 @@ body{background:#fafafd}
 @media(max-width:730px){.launch{grid-template-columns:1fr;gap:28px;padding:34px 0 24px}.pitch h1{font-size:clamp(42px,11vw,62px);margin:16px 0}.topLinks{gap:14px}.topLinks a{font-size:13px}.brand{font-size:19px}.launchActions{margin:22px 0 10px;gap:20px}.pitch small{font-size:12px}.hardwareBox{flex-direction:column;align-items:flex-start}.demoTop{padding:15px 18px 8px}.watch{height:clamp(145px,40vw,222px)}.wait{padding:12px 18px}.galleryTitle{padding-top:32px}.galleryTitle h2{font-size:30px}.demo{border-radius:20px}.pitch p{max-width:none}}
 @media(max-width:500px){.topLinks .repoLink{display:none}.repoLink{padding:7px}.topLinks{gap:10px}.demoControls label{font-size:13px}.demoBottom{font-size:12px;gap:6px}.launchActions{flex-wrap:wrap}.launchActions button{padding:13px 15px}.hardwareBox h2{font-size:23px}}
 @media(max-width:365px){.launchActions{gap:10px}.launchActions button,.launchActions a{font-size:13px}.launchActions button span{margin:0}.topLinks{gap:7px}.brand{font-size:17px}.demoTop{font-size:15px}.demoControls label{gap:4px}}
+.pilot{display:grid;grid-template-columns:1fr 1fr;gap:22px 48px;align-items:center;margin-bottom:24px;padding:30px;border:1px solid var(--line);border-radius:20px;scroll-margin-top:18px}
+.pilot .kicker{font-size:11px}.pilot h2{margin:8px 0;font-size:clamp(23px,2.1vw,30px);letter-spacing:-.8px;line-height:1.2}
+.pilot p{line-height:1.55;color:#50536a}.pilot details{margin-top:9px}.pilot summary{font-size:13px}
+.pilotLab{background:#f5f4ff;border-radius:14px;padding:20px}
+.pilotLab label{font-size:14px;font-weight:650;color:var(--ink)}
+.pilotControls,.pilotFeedback{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.pilotControls{margin:8px 0 12px}.pilotControls input{width:100%;font-size:16px}.pilotControls button{flex-shrink:0}
+#pilotOutcome{color:#565573;font-size:14px}#pilotOutcome[data-passed=true]{color:#006252;font-weight:600}
+#pilotSave{margin-top:12px}
+.pilotFeedback{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px}
+.pilotFeedback strong{font-size:16px}.pilotFeedback p{margin-top:3px;font-size:13px}
+@media(max-width:760px){.pilot{grid-template-columns:1fr;padding:18px;gap:16px}.pilotFeedback{align-items:start;flex-direction:column}.pilotLab{padding:14px}.pilotControls{gap:8px}.pilotControls button{padding:12px}.topLinks .repoLink{display:none}}
+@media(max-width:390px){.topLinks{gap:8px}.topLinks a{font-size:12px}.pilotControls button{padding:12px 8px}}

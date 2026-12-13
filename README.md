@@ -2,6 +2,12 @@
 
 [Open the gallery](https://gericke98.github.io/openband-apps/#apps) to try wearable rules in a browser. No account or wearable is required. Simulation assumes the displayed permissions. It never installs firmware, accesses live sensors or vibrates a device.
 
+## Join the first 20 developer testers
+
+[Try the run-only alert](https://gericke98.github.io/openband-apps/#pilot). Find a cadence threshold that gives you one alert while running and none while walking. Download the app and import it into the gallery to customize it further.
+
+[Share feedback](https://github.com/gericke98/openband-apps/issues/new?template=developer-pilot.yml) even if you could not finish. What would you build, and what got in your way? Submissions are public and require a GitHub account. Please keep personal data and private recordings out of the report.
+
 ## Build your first app
 
 On the [OpenBand home page](https://gericke98.github.io/openband-apps/), move the cadence slider and choose **Build an app**. Your selected threshold carries over to a new fork. Select **Simulate** and download the app JSON to keep it.
