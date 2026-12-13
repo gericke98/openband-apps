@@ -2,32 +2,78 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://raw.githubusercontent.com; img-src data:; base-uri 'none'; form-action 'none'">
-<title>OpenBand Apps · Wearable app gallery</title>
+<title>OpenBand · Build an app for your wrist</title>
 <meta name="description" content="Explore, fork and simulate wearable apps in your browser. No band or account required.">
 <link rel="icon" href="data:,"><link rel="stylesheet" href="./gallery.css"><script type="module" src="./gallery.js"></script>
 </head><body>
 <header><div class="wrap nav">
-<a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#6247dd"/><path d="M6 16h4l3-8 5 16 3-8h5" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>OpenBand <span>Apps</span></a>
-<a href="https://github.com/gericke98/openband-apps" class="repoLink">GitHub ↗</a>
+<a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#6247dd"/><path d="M6 16h4l3-8 5 16 3-8h5" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>OpenBand</a>
+<div class="topLinks"><a href="#apps">App gallery</a><a href="#hardware">Hardware</a><a href="https://github.com/gericke98/openband-apps" class="repoLink">GitHub ↗</a></div>
 </div></header>
 <main class="wrap">
-<div class="intro">
-<div><div class="eyebrow">Virtual wearable lab</div>
-<h1>App gallery</h1>
-<p>Pick an app, change its behavior and see when it fires. <br>Try a synthetic workout without a band or an account.</p></div>
-<svg viewBox="0 0 340 148" class="bandArt" aria-hidden="true">
-<g fill="none" stroke="#8574d3" stroke-width="1.2" opacity=".45"><ellipse cx="175" cy="76" rx="148" ry="44"/><ellipse cx="175" cy="76" rx="128" ry="32"/></g>
-<path stroke="#6642dd" stroke-width="3" fill="none" d="M0 76h42l7-14 10 32 17-61 14 79 10-36h135l10-24 14 44 16-51 12 31h53"/>
-<g transform="translate(171 74) rotate(23)">
-<rect x="-31" y="-109" width="62" height="220" rx="20" fill="#514191"/>
-<path d="M-22-100v199M22-100v199" stroke="#a294ff" stroke-width="2" stroke-dasharray="4 3"/>
-<rect x="-41" y="-55" width="82" height="116" rx="29" fill="#18162c"/>
-<rect x="-41" y="-60" width="82" height="116" rx="29" fill="#36304d"/>
-<rect x="-35" y="-54" width="70" height="104" rx="24" fill="#15132d"/>
-<circle r="24" fill="none" stroke="#514191" stroke-width="5"/>
-<path d="M0-24A24 24 0 1 1-24 0" stroke="#65efd4" stroke-width="5" stroke-linecap="round" fill="none"/>
-<path d="M-15 0h6l4-11 8 23 5-12h7" stroke="white" stroke-width="3" stroke-linejoin="round" fill="none"/>
-</g></svg></div>
+<div class="launch">
+  <div class="pitch">
+    <div class="kicker"><i></i> Wearable app playground</div>
+    <h1>Build an app<br>for <em>your wrist.</em></h1>
+    <p>Make a band buzz when you hit your running cadence. Change the rule, test it on a virtual band and take the app with you.</p>
+    <div class="launchActions">
+      <button id="newApp" class="primary">Build an app <span aria-hidden="true">→</span></button>
+      <a href="#apps">Explore the gallery</a>
+    </div>
+    <small>Runs in your browser. No account or hardware needed.</small>
+  </div>
+  <div class="demo">
+    <div class="demoTop"><span>Running cadence</span><span class="liveTag">Simulation</span></div>
+    <svg viewBox="0 0 500 208" class="watch" aria-hidden="true">
+      <defs>
+        <linearGradient id="strap" x2="1" y2=".4">
+          <stop stop-color="#29253d"/><stop offset=".32" stop-color="#6d6787"/><stop offset=".63" stop-color="#38334e"/><stop offset="1" stop-color="#211d34"/>
+        </linearGradient>
+        <linearGradient id="metal" x2=".8" y2=".9">
+          <stop stop-color="#a8a2ba"/><stop offset=".14" stop-color="#4b485d"/><stop offset=".53" stop-color="#242133"/><stop offset=".87" stop-color="#494459"/><stop offset="1" stop-color="#9390a4"/>
+        </linearGradient>
+        <linearGradient id="face" x2="1" y2=".5">
+          <stop stop-color="#373548"/><stop offset=".4" stop-color="#282638"/><stop offset="1" stop-color="#141222"/>
+        </linearGradient>
+        <pattern id="weave" width="4" height="5" patternUnits="userSpaceOnUse">
+          <path d="M0 0l2 2-2 3m4-5L2 2l2 3" fill="none" stroke="#aea6ca" stroke-opacity=".32" stroke-width=".9"/>
+        </pattern>
+        <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#c7baf9" opacity=".35"/></pattern>
+      </defs>
+      <rect width="500" height="208" fill="url(#dots)"/>
+      <g fill="none" stroke="#b0a0f3" opacity=".32">
+        <ellipse cx="250" cy="108" rx="162" ry="72"/><ellipse cx="250" cy="108" rx="205" ry="91"/>
+      </g>
+      <path d="M0 110h62l8-14 12 26 13-50 16 76 13-38h251l14-34 16 68 14-56 9 22h72" fill="none" stroke="#a293ff" stroke-width="2.5" stroke-linejoin="round"/>
+      <g transform="translate(251 104) rotate(29)">
+        <rect x="-50" y="-170" width="100" height="340" fill="#131027"/>
+        <rect x="-46" y="-170" width="92" height="340" fill="url(#strap)"/>
+        <rect x="-43" y="-170" width="86" height="340" fill="url(#weave)"/>
+        <path d="M-39-170v340M39-170v340" stroke="#dad4ff" stroke-width="1.2" stroke-dasharray="4 4" opacity=".45"/>
+        <rect x="-59" y="-68" rx="31" width="118" height="147" fill="#100f1c"/>
+        <rect x="-59" y="-74" rx="31" width="118" height="147" fill="url(#metal)"/>
+        <rect x="-54" y="-69" rx="27" width="108" height="137" fill="url(#face)" stroke="#171526" stroke-width="1.5"/>
+        <path d="M-25 0h10l8-19L8 21l9-21h9" stroke="#8bf7db" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" id="watchPulse"/>
+        <g fill="#9995b4"><circle cx="-7" cy="44" r="1.7"/><circle cy="44" r="1.7"/><circle cx="7" cy="44" r="1.7"/></g>
+      </g>
+    </svg>
+    <div class="demoControls">
+      <label for="cadence">Alert threshold <output for="cadence" id="threshold">160 steps/min</output></label>
+      <input id="cadence" type="range" min="120" max="200" step="5" value="160">
+      <div class="demoBottom"><span>30 s at or above target</span><strong id="outcome" role="status">Loading…</strong></div>
+    </div>
+  </div>
+</div>
+<div class="hardwareBox" id="hardware">
+  <div>
+    <div class="kicker">Hardware in development</div>
+    <h2>Want a developer kit?</h2>
+    <p>Sign in to GitHub and add a public 👍 to join. Subscribe for updates. No payment or reservation.</p>
+  </div>
+  <a class="wait" href="https://github.com/gericke98/openband-apps/issues/1">Join the hardware waitlist ↗</a>
+</div>
+<div id="apps" class="galleryTitle"><h2>App gallery</h2><p>Fork any rule and test it on the same 66-minute synthetic workout.</p></div>
+
 <div id="githubSource">
 <div class="row sourceRow"><a id="repoName" href="https://github.com/gericke98/openband-apps/blob/main/apps.json">OpenBand catalog</a>
 <button id="repoReset" class="flat link" hidden>Restore catalog</button>

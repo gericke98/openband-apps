@@ -1,6 +1,12 @@
 # OpenBand Apps
 
-[Open the gallery](https://gericke98.github.io/openband-apps/) to try wearable rules in a browser. No account or wearable is required. Simulation assumes the displayed permissions. It never installs firmware, accesses live sensors or vibrates a device.
+[Open the gallery](https://gericke98.github.io/openband-apps/#apps) to try wearable rules in a browser. No account or wearable is required. Simulation assumes the displayed permissions. It never installs firmware, accesses live sensors or vibrates a device.
+
+## Build your first app
+
+On the [OpenBand home page](https://gericke98.github.io/openband-apps/), move the cadence slider and choose **Build an app**. Your selected threshold carries over to a new fork. Select **Simulate** and download the app JSON to keep it.
+
+Interested in a developer kit? [Join the hardware waitlist](https://github.com/gericke98/openband-apps/issues/1) by adding a public 👍 to the opening post. A GitHub account is required for the waitlist. Subscribe separately for notifications. The kit is in development and there is no payment or reservation.
 
 ## Try an app
 

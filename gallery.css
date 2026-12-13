@@ -63,9 +63,6 @@ dialog{width:min(500px,93vw);color:var(--ink)}dialog::backdrop{background:#11142
 a{color:#5334ba;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
 .brand{display:flex;align-items:center;color:var(--ink)}.brand:hover{text-decoration:none}
 .repoLink{padding:8px 15px;border:1px solid var(--line);border-radius:10px;color:var(--ink)}
-.intro{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(105deg,#f0edff,#e7e5ff 72%,#e4f7f5);border-radius:22px;overflow:hidden;margin:28px 0 22px}
-.intro>div{padding:28px 36px}.intro h1{font-size:clamp(32px,4vw,46px)}.intro p{font-size:15px;color:#505069}
-.bandArt{width:38%;align-self:stretch;max-height:222px;margin-right:3%}
 #githubSource{margin:0 0 16px}#repoName{overflow-wrap:anywhere;color:var(--ink)}
 #repoStatus:not(:empty){margin:12px 0;color:#6a4382}
 .sourceRow{flex-wrap:wrap;align-items:baseline}.sourceRow details{margin-left:auto}.sourceRow details[open]{width:100%}
@@ -75,5 +72,38 @@ summary{cursor:pointer;color:var(--purple);font-weight:600}
 .appCard{box-shadow:0 4px 12px #28214906}
 button.flat{color:var(--purple)}#appClose{padding:6px}
 #gallery details{margin:20px 0}
-@media(max-width:880px){.nav{height:66px;padding:0}.intro>div{padding:22px}.intro br{display:none}.intro p{max-width:360px}.bandArt{width:32%}}
-@media(max-width:620px){.bandArt{display:none}.intro{margin:18px 0}.intro>div{padding:20px}.intro p{font-size:14px}.sourceRow{gap:8px}.appCard{gap:9px}#appSearch{font-size:16px}.sourceRow summary{font-size:13px}}
+@media(max-width:880px){.nav{height:66px;padding:0}}
+@media(max-width:620px){.sourceRow{gap:8px}.appCard{gap:9px}#appSearch{font-size:16px}.sourceRow summary{font-size:13px}}
+body{background:#fafafd}
+.topLinks,.launchActions,.demoTop,.demoBottom,.hardwareBox,.demoControls label{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.topLinks{gap:30px}.topLinks a{color:var(--ink)}.topLinks a:hover{color:var(--purple)}
+.brand{font-size:22px;letter-spacing:-1px}.brand svg{margin-right:6px}
+.launch{display:grid;grid-template-columns:1fr .97fr;gap:6%;align-items:center;padding:56px 0 48px}
+.kicker{font:650 12px/1.4 ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#6046bc}
+.kicker i{background:#7256e1;box-shadow:0 0 0 4px #ece8ff;margin:0 7px 1px 3px}
+.pitch h1{font-size:clamp(52px,6.08vw,80px);line-height:1.015;letter-spacing:-.042em;font-weight:730;margin:20px 0 22px}
+.pitch em{font-style:normal;color:var(--purple)}
+.pitch p{font-size:clamp(16px,1.45vw,19px);line-height:1.5;max-width:490px;color:#53586e}
+.launchActions{margin:28px 0 14px;justify-content:flex-start;gap:25px}
+.launchActions button,.wait{display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:650;padding:14px 20px;border-radius:11px}
+.launchActions button span{font-size:21px;line-height:1;margin-left:8px}
+.launchActions a{font-size:15px}.pitch small{font-size:13px}
+.demo{border-radius:26px;color:#fff;background:radial-gradient(ellipse at 54% 36%,#5944a9,#282049 60%,#18152d 100%);box-shadow:0 14px 30px #3226711c;overflow:hidden;min-width:0}
+.demoTop{padding:22px 26px 8px;font-weight:660;font-size:17px;letter-spacing:-.35px}
+.liveTag{color:#d5ccff;background:#ffffff12;border:1px solid #ffffff27;font-size:12px;border-radius:24px;padding:4px 11px;letter-spacing:.2px}
+.watch{display:block;width:100%}
+.demoControls{margin:0 16px 16px;padding:16px 19px;border-radius:16px;background:#17132bee;border:1px solid #ffffff1f}
+.demoControls label{font-size:14px;font-weight:550;color:#efeefa}
+.demoControls output{color:#9af6da;font-weight:650}
+#cadence{display:block;cursor:pointer;width:100%;height:28px;accent-color:#ad9bff;box-shadow:none;padding:0;margin:6px 0}
+.demoBottom{color:#d4d0e9;font-size:13px}.demoBottom strong{color:white;white-space:nowrap}
+.hardwareBox{padding:24px 30px;border:1px solid #ddd6ff;border-radius:18px;background:linear-gradient(110deg,#f1edff,#eae8ff);scroll-margin-top:20px}
+.hardwareBox h2{font-size:25px;letter-spacing:-.8px;margin:4px 0}.hardwareBox p{color:#53516c}
+.hardwareBox .kicker{font-size:11px}.wait{background:#24213c;color:white;flex-shrink:0}
+.wait:hover{text-decoration:none;background:#40375e}
+.galleryTitle{padding-top:48px;margin-bottom:24px}
+.galleryTitle h2{font-size:36px;letter-spacing:-1.6px}.galleryTitle p{font-size:16px}
+@media(max-width:920px){.launch{gap:4%;padding:36px 0}.pitch h1{font-size:clamp(42px,6vw,54px)}.launchActions{gap:14px}.launchActions button,.wait{font-size:14px;padding:12px}.demoControls{padding:12px;margin:0 10px 10px}.hardwareBox{padding:20px}.demoBottom{font-size:12px}.launchActions a{font-size:14px}}
+@media(max-width:730px){.launch{grid-template-columns:1fr;gap:28px;padding:34px 0 24px}.pitch h1{font-size:clamp(42px,11vw,62px);margin:16px 0}.topLinks{gap:14px}.topLinks a{font-size:13px}.brand{font-size:19px}.launchActions{margin:22px 0 10px;gap:20px}.pitch small{font-size:12px}.hardwareBox{flex-direction:column;align-items:flex-start}.demoTop{padding:15px 18px 8px}.watch{height:clamp(145px,40vw,222px)}.wait{padding:12px 18px}.galleryTitle{padding-top:32px}.galleryTitle h2{font-size:30px}.demo{border-radius:20px}.pitch p{max-width:none}}
+@media(max-width:500px){.topLinks .repoLink{display:none}.repoLink{padding:7px}.topLinks{gap:10px}.demoControls label{font-size:13px}.demoBottom{font-size:12px;gap:6px}.launchActions{flex-wrap:wrap}.launchActions button{padding:13px 15px}.hardwareBox h2{font-size:23px}}
+@media(max-width:365px){.launchActions{gap:10px}.launchActions button,.launchActions a{font-size:13px}.launchActions button span{margin:0}.topLinks{gap:7px}.brand{font-size:17px}.demoTop{font-size:15px}.demoControls label{gap:4px}}
