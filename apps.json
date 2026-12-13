@@ -1,0 +1,118 @@
+{
+  "format": "openband.catalog.v1",
+  "entries": [
+    {
+      "format": "openband.gallery.v1",
+      "title": "Move reminder",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.move",
+        "when": {
+          "field": "activity",
+          "op": "eq",
+          "value": "rest",
+          "seconds": 2700
+        },
+        "then": {
+          "vibrate": "double",
+          "increment": "reminders"
+        }
+      }
+    },
+    {
+      "format": "openband.gallery.v1",
+      "title": "Running cadence",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.run-cadence",
+        "when": {
+          "field": "spm",
+          "op": "gte",
+          "value": 160,
+          "seconds": 30
+        },
+        "then": {
+          "vibrate": "single",
+          "increment": "intervals"
+        }
+      }
+    },
+    {
+      "format": "openband.gallery.v1",
+      "title": "Wrist turn",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.wrist-turn",
+        "when": {
+          "field": "gesture",
+          "op": "positiveX",
+          "value": 60,
+          "seconds": 1
+        },
+        "then": {
+          "vibrate": "single",
+          "increment": "turns"
+        }
+      }
+    },
+    {
+      "format": "openband.gallery.v1",
+      "title": "Walking streak",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.walk-streak",
+        "when": {
+          "field": "activity",
+          "op": "eq",
+          "value": "walk",
+          "seconds": 300
+        },
+        "then": {
+          "vibrate": "single",
+          "increment": "streaks"
+        }
+      }
+    },
+    {
+      "format": "openband.gallery.v1",
+      "title": "Rotation alert",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.rotation-alert",
+        "when": {
+          "field": "motion",
+          "op": "gte",
+          "value": 50,
+          "seconds": 1
+        },
+        "then": {
+          "vibrate": "single",
+          "increment": "alerts"
+        }
+      }
+    },
+    {
+      "format": "openband.gallery.v1",
+      "title": "Pulse threshold",
+      "parentAppId": null,
+      "program": {
+        "version": 1,
+        "id": "org.openband.pulse-threshold",
+        "when": {
+          "field": "bpm",
+          "op": "gte",
+          "value": 145,
+          "seconds": 60
+        },
+        "then": {
+          "vibrate": "double"
+        }
+      }
+    }
+  ]
+}

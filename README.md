@@ -1,0 +1,25 @@
+# OpenBand Apps
+
+[Open the gallery](https://gericke98.github.io/openband-apps/) to try wearable rules in a browser. No account or wearable is required. Simulation assumes the displayed permissions. It never installs firmware, accesses live sensors or vibrates a device.
+
+## Try an app
+
+1. Choose **Running cadence → Fork & edit**. Simulate the default rule.
+2. Change the threshold from 160 to 180 steps per minute. Run the simulation again. The original fires once and the edited version stays quiet.
+3. Choose **Download app** to keep the title, rule and parent ID. **Save to gallery** lasts only until the page reloads. **Download rule** exports just the rule.
+
+The synthetic circuit includes 46 minutes at rest, a seven-minute walk, six minutes of running and another seven-minute walk. A five-minute cooldown can block a repeated request. Results are software tests only.
+
+## Contribute an app
+
+Fork this repository. Add the complete downloaded app object to the entries array in [apps.json](apps.json) and open a pull request changing only that file. Use your own nonpersonal title. A new app needs its own stable program ID. Preserve it for revisions. Keep parentAppId for forks. Never include sensor recordings, personal information or credentials. Only contribute work you have permission to share.
+
+Run `node validate.mjs` with Node 22.12+ or 24 to validate the catalog and simulate every app. No dependency installation is required. Serve the directory locally with `python3 -m http.server 8000 --bind 127.0.0.1` and visit http://127.0.0.1:8000/ to review the browser experience.
+
+Maintainers should review changes, check permissions and simulate each new rule before merging. The site serves the default branch. Changes to apps.json require no site rebuild. Imported metadata and attribution are unverified.
+
+## Load a specific version
+
+Open a public gallery app or catalog JSON file on GitHub and press **Y** to get a permalink to the commit. Paste the full link into **Load from GitHub**. Use simple file names with letters, digits, dots, hyphens and underscores. Branch and tag URLs are rejected. The commit identifies the version of the data. The currently loaded simulator evaluates it.
+
+This site contains static browser assets and a bundled validation command. The same OpenBand sandbox handles simulation in both. The Zod dependency notice is in THIRD_PARTY.txt. No public registry account, automatic updates from third-party repositories or cloud storage is required.
