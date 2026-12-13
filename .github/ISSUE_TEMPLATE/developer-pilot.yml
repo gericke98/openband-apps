@@ -7,22 +7,23 @@ body:
     attributes:
       value: |
         Thanks for trying [the run-only alert challenge](https://gericke98.github.io/openband-apps/#pilot). This report is public. Please omit contact details, health data, device IDs and private files.
-  - type: dropdown
+  - type: checkboxes
     id: result
     attributes:
-      label: How far did you get?
+      label: What did you try?
+      description: Select all that apply. It's fine to report a blocker.
       options:
-        - I made the alert fire only on a run
-        - I tried the rule but could not get the expected result
-        - I could not start the simulator
-        - I explored a different app
-    validations:
-      required: true
+        - label: I could not start the simulator
+        - label: I tested the cadence challenge
+        - label: I opened the hint
+        - label: I made the alert fire only on a run
+        - label: I created or changed a different rule and simulated it
   - type: textarea
     id: idea
     attributes:
-      label: What would you build or change?
-      description: Describe one app idea, a missing sensor or a step that was confusing.
+      label: What did you expect and what happened?
+      description: If you built a rule, describe the change and the simulation result. If you got stuck, tell us where or what was missing.
+      placeholder: I changed the walk timer to two minutes. I expected one buzz per walk and saw alerts at minutes 48 and 61.
     validations:
       required: true
   - type: dropdown
